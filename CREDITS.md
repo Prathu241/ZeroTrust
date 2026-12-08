@@ -3,7 +3,8 @@
 ## Supplied by the organisers
 - **Sentinel Sandbox v1.1** (Zscaler, Inc., MIT) — the template MCP broker kit (`sentinel_sandbox.broker_kit`), Acme Global
   tool server, catalogue, step-up approver and the `sentinel check` / `sentinel audit test` harness. Vendored
-  **unmodified** under `vendor/sentinel-sandbox/`, with its `LICENSE` and `NOTICE`. SentinelGate is written against the
+  under `vendor/sentinel-sandbox/` with its `LICENSE` and `NOTICE`; code unmodified, only the two contest PDFs in
+  `docs/contest/` omitted (their Markdown versions are kept). SentinelGate is written against the
   kit's `decide` / `inspect` / `record` / `on_error` hooks; it does not replace the kit.
 - **AgentDojo** 0.1.35 (Debenedetti et al., ETH Zurich, MIT) — the task-suite framework the sandbox is built on.
 
